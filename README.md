@@ -12,7 +12,7 @@ This study investigated transcriptional responses to a lipopeptide preparation d
 
 
 ## Google Colab Notebooks
--FastQC,Trimming and mapping 
+- FastQC,Trimming and mapping 
 
 E.coli:
 L.monocytogenes:
