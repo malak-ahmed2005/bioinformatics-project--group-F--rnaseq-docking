@@ -15,12 +15,14 @@ This study investigated transcriptional responses to a lipopeptide preparation d
 
 - Normalization & Differential Expression Analysis (DESeq2)  
  
-L.monocytogenes:https://colab.research.google.com/drive/1jOELVFnalDbFsBeamxjWd6tzhHZrg7aP
 E.coli:https://colab.research.google.com/drive/1lsX0v7SlkdcwzLamQm-s-WDFQ2ucbNYR?usp=sharing
+L.monocytogenes:https://colab.research.google.com/drive/1jOELVFnalDbFsBeamxjWd6tzhHZrg7aP
 
 
 
-- Functional Enrichment Analysis  
+- Functional Enrichment Analysis
+  E.coli:https://drive.google.com/file/d/1yrrhsdIFdrSdzgJZdFQdJg5SJLFrgd94/view?usp=sharing
+  L.monocytogenes:
  
 
 ## Results
