@@ -14,8 +14,8 @@ This study investigated transcriptional responses to a lipopeptide preparation d
 ## Google Colab Notebooks
 - FastQC,Trimming and mapping 
 
-E.coli:
-L.monocytogenes:
+E.coli:https://colab.research.google.com/drive/1H0angFKZGS-lqhWLz1WqqIz5eQekk7Iz?usp=sharing
+L.monocytogenes:https://colab.research.google.com/drive/1jKV9a_viDJrfEtA2Kg7VYuOhhYDaiQFL
 - Normalization & Differential Expression Analysis (DESeq2)  
  
 E.coli:https://colab.research.google.com/drive/1lsX0v7SlkdcwzLamQm-s-WDFQ2ucbNYR?usp=sharing
