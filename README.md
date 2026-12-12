@@ -27,7 +27,11 @@ E.coli:https://colab.research.google.com/drive/1lsX0v7SlkdcwzLamQm-s-WDFQ2ucbNYR
 All generated figures and tables are included in this repository.
 
 ## Comparisons Summary
+## Comparisons Summary
 
+Differential expression analysis was performed independently
+for each comparison. Key DEGs were selected based on adjusted
+p-value (padj) and log2 fold change thresholds.
 
 
 ## Report
