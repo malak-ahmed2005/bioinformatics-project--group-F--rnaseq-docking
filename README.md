@@ -12,7 +12,9 @@ This study investigated transcriptional responses to a lipopeptide preparation d
 
 
 ## Google Colab Notebooks
-
+-FastQC and Trimming
+E.coli:
+L.monocytogenes:
 - Normalization & Differential Expression Analysis (DESeq2)  
  
 E.coli:https://colab.research.google.com/drive/1lsX0v7SlkdcwzLamQm-s-WDFQ2ucbNYR?usp=sharing
