@@ -4,8 +4,9 @@
 This study investigated transcriptional responses to a lipopeptide preparation derived from Bacillus velezensis HJ1 in Escherichia coli  and Listeria monocytogenes . RNA sequencing was used to characterize treatment-associated changes in gene expression in the two species ,followed by functional enrichment and molecular docking.
 
 ## Data
-- Organism: 
-- Experimental design includes the following comparisons:
+- Organism: Escherichia coli O157 NCCP 15739
+- Organism: Listeria monocytogenes KCTC 13064
+- Experimental design:Bacterial suspensions were exposed to the HJ1-derived lipopeptide preparation at a species-specific subinhibitory concentration for 2 h. Untreated bacterial suspensions maintained under the same experimental conditions served as controls. Three independent biological replicates were prepared per group.Bacterial cultures were prepared as described in the manuscript; glycerol stocks were revived on tryptic soy agar and inocula were prepared in tryptic soy broth.Total RNA was extracted using RiboEx reagent (GeneAll Biotechnology, Republic of Korea) according to the manufacturer's instructions. RNA quantity and quality were assessed prior to library preparation. Ribosomal RNA was depleted using the NEBNext rRNA Depletion Kit (Bacteria; New England Biolabs, USA). Strand-specific libraries were prepared using the TruSeq Stranded Total RNA Library Prep Gold Kit (Illumina, USA) and sequenced on the Illumina NovaSeq X platform in paired-end mode (101 bp) by Macrogen (Republic of Korea).
 
 
 
