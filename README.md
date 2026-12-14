@@ -22,6 +22,7 @@ Scope:	Multispecies
    E.coli:https://colab.research.google.com/drive/1H0angFKZGS-lqhWLz1WqqIz5eQekk7Iz?usp=sharing
    L.monocytogenes:https://colab.research.google.com/drive/1jKV9a_viDJrfEtA2Kg7VYuOhhYDaiQFL
 - Count matrix preparation
+  
    E.coli:https://colab.research.google.com/drive/1lsX0v7SlkdcwzLamQm-s-WDFQ2ucbNYR?usp=sharing
    L.monocytogenes:https://colab.research.google.com/drive/1rCa06jXNZzifViZlLQ2v67kcEcH5jJhY?usp=sharing
 - Normalization & Differential Expression Analysis (DESeq2)  
