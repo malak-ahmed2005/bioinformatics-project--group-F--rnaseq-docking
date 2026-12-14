@@ -37,9 +37,9 @@ Scope:	Multispecies
   E.coli:https://drive.google.com/file/d/1yrrhsdIFdrSdzgJZdFQdJg5SJLFrgd94/view?usp=sharing
   L.monocytogenes:https://colab.research.google.com/drive/1mflvOsbrRaQ13lYyDeMAK8yM2WgR5Tma?usp=sharing
 
-  
+  ## Proteomics
+  - gromacs:https://drive.google.com/drive/folders/19RwJkxlMdGVywnhBf_3Q5bxG_WHXLU7B?usp=drive_link
  
-
 ## Results
 All generated figures and tables are included in this repository.
 
