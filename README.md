@@ -1,7 +1,7 @@
 # group-F
  
 ## Overview
-This study investigated transcriptional responses to a lipopeptide preparation derived from Bacillus velezensis HJ1 in Escherichia coli O157 NCCP 15739 and Listeria monocytogenes KCTC 13064. RNA sequencing was used to characterize treatment-associated changes in gene expression in the two species. ,followed by functional enrichment and molecular docking.
+This study investigated transcriptional responses to a lipopeptide preparation derived from Bacillus velezensis HJ1 in Escherichia coli O157 NCCP 15739 and Listeria monocytogenes KCTC 13064. RNA sequencing was used to characterize treatment-associated changes in gene expression in the two species,followed by functional enrichment and molecular docking.
 
 ## Data
 Accession	PRJNA1571004; GEO: GSE356756
