@@ -1,0 +1,49 @@
+HEADER	Output of DoGSiteScorer by A. Volkamer
+HEADER	Pocket 8 with 43 binding site atoms written.
+HEADER	References: 
+HEADER	A. Volkamer et al. Analyzing the topology of active sites: on the prediction of pockets and subpockets. J. Chem. Inf. Model. 2010,50(11), 2041-52
+HEADER	A. Volkamer et al. Combining global and local measures for structure-based druggability predictions. J. Chem. Inf. Model. 2012,52,360-372
+HEADER	Geometric pocket center at -14.08 -12.62  -4.35 with max radius 6.69
+ATOM   2495  CG  TRP A 318      -9.773 -12.331  -0.459  0.00  0.00           C
+ATOM   2496  CD1 TRP A 318     -11.058 -12.734  -0.314  0.00  0.00           C
+ATOM   2497  CD2 TRP A 318      -9.156 -13.267  -1.411  0.00  0.00           C
+ATOM   2498  NE1 TRP A 318     -11.289 -13.846  -1.098  0.00  0.00           N
+ATOM   2499  CE2 TRP A 318     -10.155 -14.211  -1.781  0.00  0.00           C
+ATOM   2500  CE3 TRP A 318      -7.879 -13.403  -1.981  0.00  0.00           C
+ATOM   2501  CZ2 TRP A 318      -9.881 -15.266  -2.683  0.00  0.00           C
+ATOM   2503  CH2 TRP A 318      -8.596 -15.380  -3.217  0.00  0.00           C
+ATOM   2900  O   TYR A 370      -8.199 -11.303  -7.271  0.00  0.00           O
+ATOM   2927  CA  MET A 373     -11.134 -13.532  -8.354  0.00  0.00           C
+ATOM   2928  C   MET A 373     -11.830 -12.165  -8.363  0.00  0.00           C
+ATOM   2929  O   MET A 373     -13.033 -12.102  -8.131  0.00  0.00           O
+ATOM   2930  CB  MET A 373     -10.915 -14.016  -6.915  0.00  0.00           C
+ATOM   2931  CG  MET A 373     -10.594 -15.513  -6.830  0.00  0.00           C
+ATOM   2932  SD  MET A 373     -11.884 -16.655  -7.419  0.00  0.00           S
+ATOM   2933  CE  MET A 373     -13.206 -16.294  -6.230  0.00  0.00           C
+ATOM   2934  N   ASN A 374     -11.090 -11.097  -8.666  0.00  0.00           N
+ATOM   2935  CA  ASN A 374     -11.604  -9.733  -8.782  0.00  0.00           C
+ATOM   2938  CB  ASN A 374     -10.848  -8.824  -7.798  0.00  0.00           C
+ATOM   2939  CG  ASN A 374     -11.099  -9.210  -6.357  0.00  0.00           C
+ATOM   2940  OD1 ASN A 374     -12.120  -8.896  -5.777  0.00  0.00           O
+ATOM   2941  ND2 ASN A 374     -10.190  -9.914  -5.733  0.00  0.00           N
+ATOM   2964  O   THR A 378     -16.224 -12.505  -9.605  0.00  0.00           O
+ATOM   2969  CA  ALA A 379     -15.984  -9.708  -9.699  0.00  0.00           C
+ATOM   2970  C   ALA A 379     -17.406  -9.953  -9.152  0.00  0.00           C
+ATOM   2973  N   GLY A 380     -17.521  -9.962  -7.817  0.00  0.00           N
+ATOM   2974  CA  GLY A 380     -18.788 -10.213  -7.122  0.00  0.00           C
+ATOM   2975  C   GLY A 380     -19.187 -11.689  -6.987  0.00  0.00           C
+ATOM   2976  O   GLY A 380     -20.155 -11.989  -6.292  0.00  0.00           O
+ATOM   2977  N   LYS A 381     -18.456 -12.630  -7.597  0.00  0.00           N
+ATOM   2978  CA  LYS A 381     -18.684 -14.063  -7.358  0.00  0.00           C
+ATOM   2979  C   LYS A 381     -18.102 -14.459  -6.006  0.00  0.00           C
+ATOM   2980  O   LYS A 381     -16.917 -14.281  -5.759  0.00  0.00           O
+ATOM   2981  CB  LYS A 381     -18.118 -14.922  -8.499  0.00  0.00           C
+ATOM   2986  N   ALA A 382     -18.939 -15.030  -5.146  0.00  0.00           N
+ATOM   2987  CA  ALA A 382     -18.507 -15.517  -3.843  0.00  0.00           C
+ATOM   2988  C   ALA A 382     -17.486 -16.663  -3.993  0.00  0.00           C
+ATOM   2989  O   ALA A 382     -17.582 -17.501  -4.890  0.00  0.00           O
+ATOM   2991  N   HIS A 383     -16.520 -16.713  -3.069  0.00  0.00           N
+ATOM   2992  CA  HIS A 383     -15.642 -17.871  -2.919  0.00  0.00           C
+ATOM   2995  CB  HIS A 383     -14.327 -17.419  -2.264  0.00  0.00           C
+ATOM   2996  CG  HIS A 383     -13.236 -18.453  -2.349  0.00  0.00           C
+ATOM   2997  ND1 HIS A 383     -12.477 -18.738  -3.464  0.00  0.00           N

@@ -1,0 +1,13 @@
+receptor = rec/torC_with_heme.pdbqt
+
+center_x = 2.111
+center_y = 2.839
+center_z = 0.77
+
+size_x = 40
+size_y = 74
+size_z = 44
+
+seed = 1072026
+scoring = vina
+exhaustiveness = 32

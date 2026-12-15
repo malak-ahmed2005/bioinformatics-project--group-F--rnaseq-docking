@@ -1,0 +1,1 @@
+{"systype":null,"dimensions":["131","131","131","90.0","90.0","90.0"],"input":["gromacs"],"forcefield":{"type":"c36m","files":["default"],"custom":["unl\/unl.rtf","unl\/unl.prm"]},"hmr":false}

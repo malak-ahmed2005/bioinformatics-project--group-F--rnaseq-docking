@@ -1,0 +1,17 @@
+metric,value,unit,status,description
+MolProbity Score,1.42,,Excellent,Combined quality metric on resolution-equivalent scale (lower is better)
+Clashscore,6.38,per 1000 atoms,Good,Steric clashes (< 5 is excellent)
+Ramachandran Favored,97.7,%,Good,Residues in favored phi/psi regions (> 98% is excellent)
+Ramachandran Allowed,2.1,%,Info,Residues in allowed regions
+Ramachandran Outliers,0.3,%,Good,Residues in outlier regions (< 0.2% is excellent)
+Rama-Z Score,0.01,,Excellent,"Ramachandran Z-score (|Z| < 2 is good, > 3 is poor)"
+Rotamer Outliers,0.9,%,Excellent,Poor side-chain conformations (< 1% is excellent)
+C-beta Deviations,0,count,Excellent,Backbone geometry issues (0 is ideal)
+CaBLAM Outliers,0.78,%,Excellent,"CA-based backbone outliers, robust at low resolution (< 1% is excellent)"
+CaBLAM Disfavored,3.37,%,Good,CA-based backbone conformations that are unusual but not outliers
+CaBLAM CA Outliers,0.26,%,Excellent,C-alpha geometry outliers from CaBLAM (< 0.5% is excellent)
+Cis-Proline,0,count,Info,Cis-proline peptide bonds (often genuine)
+Cis-Nonproline,0,count,Excellent,Cis-nonproline peptide bonds (usually errors)
+Twisted Peptides,1,count,Outlier,Twisted peptide bonds (always problematic)
+Bond Length RMSD,0.0223,Å,Good,Bond length deviation from ideal (< 0.02 Å is excellent)
+Bond Angle RMSD,1.6,°,Excellent,Bond angle deviation from ideal (< 2.0° is excellent)

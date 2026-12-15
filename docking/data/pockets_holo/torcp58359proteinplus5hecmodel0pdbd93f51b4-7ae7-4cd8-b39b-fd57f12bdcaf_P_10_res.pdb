@@ -1,0 +1,35 @@
+HEADER	Output of DoGSiteScorer by A. Volkamer
+HEADER	Pocket 10 with 29 binding site atoms written.
+HEADER	References: 
+HEADER	A. Volkamer et al. Analyzing the topology of active sites: on the prediction of pockets and subpockets. J. Chem. Inf. Model. 2010,50(11), 2041-52
+HEADER	A. Volkamer et al. Combining global and local measures for structure-based druggability predictions. J. Chem. Inf. Model. 2012,52,360-372
+HEADER	Geometric pocket center at -14.58 -17.65 -19.92 with max radius 6.76
+ATOM   2068  O   PRO A 264     -15.556 -21.520 -16.343  0.00  0.00           O
+ATOM   2073  CA  GLY A 265     -13.656 -22.214 -18.291  0.00  0.00           C
+ATOM   2074  C   GLY A 265     -12.606 -21.200 -17.837  0.00  0.00           C
+ATOM   2075  O   GLY A 265     -11.923 -20.608 -18.676  0.00  0.00           O
+ATOM   2076  N   LYS A 266     -12.421 -21.019 -16.531  0.00  0.00           N
+ATOM   2081  CG  LYS A 266     -13.314 -18.346 -15.781  0.00  0.00           C
+ATOM   2082  CD  LYS A 266     -14.041 -17.308 -14.939  0.00  0.00           C
+ATOM   2083  CE  LYS A 266     -15.162 -16.779 -15.824  0.00  0.00           C
+ATOM   2266  CG1 VAL A 289     -16.778 -21.589 -21.212  0.00  0.00           C
+ATOM   2267  CG2 VAL A 289     -16.915 -23.466 -19.609  0.00  0.00           C
+ATOM   2277  CB  ASP A 291     -16.850 -18.207 -24.505  0.00  0.00           C
+ATOM   2278  CG  ASP A 291     -17.804 -17.248 -23.784  0.00  0.00           C
+ATOM   2280  OD2 ASP A 291     -17.385 -16.745 -22.724  0.00  0.00           O
+ATOM   2281  N   THR A 292     -16.088 -21.181 -25.483  0.00  0.00           N
+ATOM   2285  CB  THR A 292     -13.992 -22.391 -24.971  0.00  0.00           C
+ATOM   2286  OG1 THR A 292     -14.565 -22.910 -23.794  0.00  0.00           O
+ATOM   2287  CG2 THR A 292     -13.234 -21.131 -24.578  0.00  0.00           C
+ATOM   2682  CB  ASP A 342     -11.205 -11.686 -18.479  0.00  0.00           C
+ATOM   2683  CG  ASP A 342     -10.315 -12.357 -19.527  0.00  0.00           C
+ATOM   2684  OD1 ASP A 342      -9.196 -12.802 -19.187  0.00  0.00           O
+ATOM   2685  OD2 ASP A 342     -10.773 -12.509 -20.678  0.00  0.00           O
+ATOM   2691  N   ASN A 344      -8.562 -15.068 -17.095  0.00  0.00           N
+ATOM   2692  CA  ASN A 344      -7.566 -15.762 -17.901  0.00  0.00           C
+ATOM   2695  CB  ASN A 344      -8.266 -16.525 -19.039  0.00  0.00           C
+ATOM   2696  CG  ASN A 344      -9.035 -17.742 -18.561  0.00  0.00           C
+ATOM   2698  ND2 ASN A 344     -10.072 -18.130 -19.282  0.00  0.00           N
+ATOM   2957  CB  ASP A 377     -15.033 -12.479 -16.644  0.00  0.00           C
+ATOM   2958  CG  ASP A 377     -13.799 -13.313 -16.285  0.00  0.00           C
+ATOM   2960  OD2 ASP A 377     -13.692 -14.434 -16.819  0.00  0.00           O

@@ -1,0 +1,47 @@
+HEADER	Output of DoGSiteScorer by A. Volkamer
+HEADER	Pocket 12 with 41 binding site atoms written.
+HEADER	References: 
+HEADER	A. Volkamer et al. Analyzing the topology of active sites: on the prediction of pockets and subpockets. J. Chem. Inf. Model. 2010,50(11), 2041-52
+HEADER	A. Volkamer et al. Combining global and local measures for structure-based druggability predictions. J. Chem. Inf. Model. 2012,52,360-372
+HEADER	Geometric pocket center at   1.10 -17.32 -13.70 with max radius 7.35
+ATOM   2111  CD2 PHE A 269      -3.458 -22.024 -12.151  0.00  0.00           C
+ATOM   2113  CE2 PHE A 269      -3.136 -21.930 -13.512  0.00  0.00           C
+ATOM   2114  CZ  PHE A 269      -3.735 -22.802 -14.438  0.00  0.00           C
+ATOM   2705  C   TRP A 346      -3.200 -12.838 -15.674  0.00  0.00           C
+ATOM   2706  O   TRP A 346      -2.132 -12.433 -15.231  0.00  0.00           O
+ATOM   2718  CA  ILE A 347      -2.207 -15.019 -16.218  0.00  0.00           C
+ATOM   2719  C   ILE A 347      -1.075 -14.458 -17.095  0.00  0.00           C
+ATOM   2720  O   ILE A 347       0.078 -14.461 -16.683  0.00  0.00           O
+ATOM   2721  CB  ILE A 347      -2.663 -16.396 -16.749  0.00  0.00           C
+ATOM   2722  CG1 ILE A 347      -3.772 -16.983 -15.842  0.00  0.00           C
+ATOM   2723  CG2 ILE A 347      -1.469 -17.367 -16.846  0.00  0.00           C
+ATOM   2724  CD1 ILE A 347      -4.398 -18.268 -16.379  0.00  0.00           C
+ATOM   2736  N   LEU A 350       0.263 -10.865 -15.517  0.00  0.00           N
+ATOM   2737  CA  LEU A 350       1.124 -11.073 -14.359  0.00  0.00           C
+ATOM   2738  C   LEU A 350       2.439 -11.752 -14.747  0.00  0.00           C
+ATOM   2739  O   LEU A 350       3.499 -11.311 -14.319  0.00  0.00           O
+ATOM   2740  CB  LEU A 350       0.368 -11.878 -13.284  0.00  0.00           C
+ATOM   2741  CG  LEU A 350       1.176 -12.072 -11.989  0.00  0.00           C
+ATOM   2743  CD2 LEU A 350       0.383 -12.940 -10.998  0.00  0.00           C
+ATOM   2744  N   ASN A 351       2.404 -12.756 -15.615  0.00  0.00           N
+ATOM   2745  CA  ASN A 351       3.612 -13.444 -16.055  0.00  0.00           C
+ATOM   2748  CB  ASN A 351       3.187 -14.647 -16.909  0.00  0.00           C
+ATOM   2749  CG  ASN A 351       4.317 -15.632 -17.107  0.00  0.00           C
+ATOM   2750  OD1 ASN A 351       5.064 -15.975 -16.212  0.00  0.00           O
+ATOM   2751  ND2 ASN A 351       4.468 -16.177 -18.293  0.00  0.00           N
+ATOM   2768  CB  ILE A 354       6.224 -12.656 -12.485  0.00  0.00           C
+ATOM   2769  CG1 ILE A 354       6.303 -13.277 -11.086  0.00  0.00           C
+ATOM   2770  CG2 ILE A 354       6.956 -13.559 -13.505  0.00  0.00           C
+ATOM   2771  CD1 ILE A 354       5.321 -12.653 -10.089  0.00  0.00           C
+ATOM   2850  CG  GLU A 364       3.540 -15.689  -9.579  0.00  0.00           C
+ATOM   2851  CD  GLU A 364       4.273 -16.721 -10.452  0.00  0.00           C
+ATOM   2852  OE1 GLU A 364       3.676 -17.150 -11.465  0.00  0.00           O
+ATOM   2860  CD  ARG A 365       0.455 -20.343  -8.583  0.00  0.00           C
+ATOM   2861  NE  ARG A 365       1.249 -21.232  -9.442  0.00  0.00           N
+ATOM   2862  CZ  ARG A 365       0.838 -21.793 -10.570  0.00  0.00           C
+ATOM   2863  NH1 ARG A 365      -0.376 -21.605 -11.018  0.00  0.00           N
+ATOM   2864  NH2 ARG A 365       1.650 -22.537 -11.250  0.00  0.00           N
+ATOM   2884  CB  LEU A 368      -1.909 -15.447 -10.025  0.00  0.00           C
+ATOM   2885  CG  LEU A 368      -2.644 -15.985 -11.270  0.00  0.00           C
+ATOM   2886  CD1 LEU A 368      -2.789 -14.934 -12.371  0.00  0.00           C
+ATOM   2887  CD2 LEU A 368      -1.887 -17.181 -11.851  0.00  0.00           C

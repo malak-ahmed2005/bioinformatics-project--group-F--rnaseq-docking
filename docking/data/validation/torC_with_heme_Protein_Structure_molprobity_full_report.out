@@ -1,0 +1,204 @@
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 3273
+     H or D atoms   : 0
+     chains         : 6
+     a.a. residues  : 390
+     nucleotides    : 0
+     water          : 0
+     other (ligands): 5
+   Ligands: HEC:5
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  atoms                 ideal   model   delta   sigma   slack  residual   deviation
+   B   1  HEC  C2D
+   B   1  HEC  C3D         1.54     1.40     0.15  2.00e-02  5.52e+01   7.4*sigma
+   D   1  HEC  C2D
+   D   1  HEC  C3D         1.54     1.40     0.15  2.00e-02  5.36e+01   7.3*sigma
+   C   1  HEC  C2D
+   C   1  HEC  C3D         1.54     1.40     0.15  2.00e-02  5.33e+01   7.3*sigma
+   F   1  HEC  C2D
+   F   1  HEC  C3D         1.54     1.41     0.13  2.00e-02  4.46e+01   6.7*sigma
+   E   1  HEC  C2D
+   E   1  HEC  C3D         1.54     1.41     0.13  2.00e-02  4.43e+01   6.7*sigma
+   C   1  HEC  CAC
+   C   1  HEC  CBC         1.54     1.44     0.10  2.00e-02  2.48e+01   5.0*sigma
+   F   1  HEC  CAC
+   F   1  HEC  CBC         1.54     1.45     0.09  2.00e-02  1.98e+01   4.5*sigma
+   E   1  HEC  CAB
+   E   1  HEC  CBB         1.54     1.46     0.09  2.00e-02  1.83e+01   4.3*sigma
+   B   1  HEC  CAC
+   B   1  HEC  CBC         1.54     1.46     0.08  2.00e-02  1.76e+01   4.2*sigma
+
+  Min. delta:    0.000 (Z=  0.001)
+  Max. delta:    0.571 (Z=  7.430)
+  Mean delta:    0.022 (Z=  0.705)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   A 385  ASP  CA
+   A 385  ASP  CB
+   A 385  ASP  CG        112.60   117.12    -4.52  1.00e+00  2.04e+01   4.5*sigma
+   A 279  GLN  OE1
+   A 279  GLN  CD
+   A 279  GLN  NE2       122.60   118.38     4.22  1.00e+00  1.78e+01   4.2*sigma
+   A 351  ASN  OD1
+   A 351  ASN  CG
+   A 351  ASN  ND2       122.60   118.49     4.11  1.00e+00  1.69e+01   4.1*sigma
+   A  68  GLN  OE1
+   A  68  GLN  CD
+   A  68  GLN  NE2       122.60   118.59     4.01  1.00e+00  1.61e+01   4.0*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    9.588 (Z=  4.521)
+  Mean delta:    1.599 (Z=  0.882)
+
+                      ----------Dihedral angles----------                      
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   A 387  LYS  CA
+   A 387  LYS  C
+   A 388  GLU  N
+   A 388  GLU  CA        180.00   149.18    30.82  5.00e+00  3.80e+01   6.2*sigma
+   A 386  LYS  CA
+   A 386  LYS  C
+   A 387  LYS  N
+   A 387  LYS  CA        180.00   151.85    28.15  5.00e+00  3.17e+01   5.6*sigma
+   A 389  GLU  CA
+   A 389  GLU  C
+   A 390  LYS  N
+   A 390  LYS  CA        180.00   153.18    26.82  5.00e+00  2.88e+01   5.4*sigma
+   A 388  GLU  CA
+   A 388  GLU  C
+   A 389  GLU  N
+   A 389  GLU  CA        180.00   157.94    22.06  5.00e+00  1.95e+01   4.4*sigma
+   F   1  HEC  C1A
+   F   1  HEC  C2A
+   F   1  HEC  CAA
+   F   1  HEC  CBA       180.00    96.58    83.42  2.00e+01  1.18e+01   4.2*sigma
+   C   1  HEC  C1A
+   C   1  HEC  C2A
+   C   1  HEC  CAA
+   C   1  HEC  CBA       180.00    96.91    83.09  2.00e+01  1.18e+01   4.2*sigma
+   E   1  HEC  C2D
+   E   1  HEC  C3D
+   E   1  HEC  CAD
+   E   1  HEC  CBD       180.00   -97.27   -82.73  2.00e+01  1.18e+01   4.1*sigma
+   F   1  HEC  CAD
+   F   1  HEC  CBD
+   F   1  HEC  CGD
+   F   1  HEC  O2D       180.00   -82.57    82.57  2.00e+01  1.18e+01   4.1*sigma
+   E   1  HEC  C1A
+   E   1  HEC  C2A
+   E   1  HEC  CAA
+   E   1  HEC  CBA       180.00    82.32   -82.32  2.00e+01  1.18e+01   4.1*sigma
+   F   1  HEC  C2D
+   F   1  HEC  C3D
+   F   1  HEC  CAD
+   F   1  HEC  CBD       180.00   -81.72    81.72  2.00e+01  1.18e+01   4.1*sigma
+   B   1  HEC  C2D
+   B   1  HEC  C3D
+   B   1  HEC  CAD
+   B   1  HEC  CBD       180.00   -98.42   -81.58  2.00e+01  1.17e+01   4.1*sigma
+   D   1  HEC  C2D
+   D   1  HEC  C3D
+   D   1  HEC  CAD
+   D   1  HEC  CBD       180.00    99.35    80.65  2.00e+01  1.17e+01   4.0*sigma
+   B   1  HEC  C1A
+   B   1  HEC  C2A
+   B   1  HEC  CAA
+   B   1  HEC  CBA       180.00    80.14   -80.14  2.00e+01  1.16e+01   4.0*sigma
+
+  Min. delta:    0.001 (Z=  0.000)
+  Max. delta:   83.425 (Z=  6.164)
+  Mean delta:   14.421 (Z=  1.005)
+
+                       ----------Chiral volumes----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.272
+  Mean delta:    0.076
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.105
+  Mean delta:    0.011
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.022   0.571   3387  Z= 0.950
+    Angle     :  1.599   9.588   4626  Z= 0.882
+    Chirality :  0.076   0.272    455
+    Planarity :  0.011   0.105    578
+    Dihedral  : 14.421  83.425   1203
+    Min Nonbonded Distance : 1.933
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 6.38
+    Ramachandran Plot:
+      Outliers :  0.26 %
+      Allowed  :  2.06 %
+      Favored  : 97.68 %
+    Rotamer:
+      Outliers :  0.92 %
+      Allowed  :  1.53 %
+      Favored  : 97.55 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.27 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole:  0.01 (0.39), residues: 388
+    helix:  0.39 (0.36), residues: 183
+    sheet: -0.03 (0.67), residues: 43
+    loop : -0.25 (0.43), residues: 162
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.011   0.001   ARG A 119 
+   TYR   0.056   0.011   TYR A 144 
+   PHE   0.052   0.009   PHE A 192 
+   TRP   0.035   0.007   TRP A 346 
+   HIS   0.004   0.001   HIS A 179 
+  
+  
+  
+  Details of bonding type rmsd/Z
+    covalent geometry    : bond        0.01444 /  0.71 ( 3372)
+    covalent geometry    : angle       1.59918 /  0.88 ( 4626)
+    Misc. bond           : bond        0.25561 / 12.23 (   15)
+
+                     ----------Asn/Gln/His flips----------                     
+
+   A 300  GLN
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.26 %
+                favored =  97.68 %
+  Rotamer outliers      =   0.92 %
+  C-beta deviations     =     0
+  Clashscore            =   6.38
+  RMS(bonds)            =   0.0223
+  RMS(angles)           =   1.60
+  MolProbity score      =   1.42

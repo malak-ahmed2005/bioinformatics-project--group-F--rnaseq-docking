@@ -1,0 +1,13 @@
+receptor = rec/torC _model1.pdbqt
+
+center_x = -14.48
+center_y = -25.69
+center_z = -4.42
+
+size_x = 22
+size_y = 22
+size_z = 24
+
+seed = 1072026
+scoring = vina
+exhaustiveness = 16

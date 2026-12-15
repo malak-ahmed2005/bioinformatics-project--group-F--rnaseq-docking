@@ -1,0 +1,61 @@
+unit,category,chain,residue_number,residue_name,atom,target,detail,score
+,Ramachandran,A,387,LYS,,,phi/psi -59.2/94.6,0.023
+,Rotamer,A,4,LEU,,,OUTLIER,0.001
+,Rotamer,A,248,THR,,,OUTLIER,0.034
+,Rotamer,A,281,VAL,,,OUTLIER,0.175
+degrees,Omega,A,388,GLU,,,2,149.2
+A overlap,Clash,A,65,VAL,HG11,F   1  HEC HBA2,,0.801
+A overlap,Clash,A,156,ALA,HB2,B   1  HEC HAD1,,0.798
+A overlap,Clash,A,185,SER,HA,A 188  PHE  CE2,,0.787
+A overlap,Clash,A,356,PHE,HB3,E   1  HEC HBC2,,0.754
+A overlap,Clash,A,129,ARG,HH22,D   1  HEC HBA2,,0.693
+A overlap,Clash,A,218,LYS,HD3,A 304  TRP  CZ3,,0.652
+A overlap,Clash,A,129,ARG,HH22,D   1  HEC  CBA,,0.647
+A overlap,Clash,A,129,ARG,NH2,D   1  HEC HBA2,,0.647
+A overlap,Clash,A,245,ILE,HD13,A 305  MET  SD,,0.63
+A overlap,Clash,A,73,VAL,HB,F   1  HEC  CMD,,0.59
+A overlap,Clash,A,353,MET,HG3,E   1  HEC  C1B,,0.563
+A overlap,Clash,A,110,ASP,OD1,A 114  LYS  HD2,,0.547
+A overlap,Clash,A,144,TYR,CZ,B   1  HEC HBB2,,0.539
+A overlap,Clash,A,203,GLY,O,A 238  ARG  NH2,,0.527
+A overlap,Clash,A,218,LYS,NZ,A 239  ASP  OD2,,0.526
+A overlap,Clash,A,212,LYS,HD3,A 305  MET  CE,,0.51
+A overlap,Clash,A,121,GLU,OE2,A 125  ARG  NH2,,0.501
+A overlap,Clash,A,51,CYS,SG,D   1  HEC HMC1,,0.49
+A overlap,Clash,A,102,GLN,HG3,D   1  HEC  CGD,,0.488
+A overlap,Clash,A,139,ARG,HA,A 142  HIS  O,,0.476
+A overlap,Clash,A,268,ILE,HG12,A 372  GLN  HB3,,0.475
+A overlap,Clash,A,156,ALA,CB,B   1  HEC HAD1,,0.461
+A overlap,Clash,A,73,VAL,HB,F   1  HEC HMD1,,0.46
+A overlap,Clash,A,142,HIS,HB3,B   1  HEC HMB2,,0.455
+A overlap,Clash,A,66,HIS,CE1,A 177  ILE HG13,,0.453
+A overlap,Clash,A,160,MET,HE1,B   1  HEC  NB,,0.453
+A overlap,Clash,A,60,GLU,OE2,A 119  ARG  NH2,,0.451
+A overlap,Clash,B,1,HEC,HBC3,B   1  HEC HMC3,,0.448
+A overlap,Clash,A,129,ARG,HH22,D   1  HEC  CGA,,0.441
+A overlap,Clash,A,339,SER,O,A 376  SER  HB3,,0.434
+A overlap,Clash,A,124,GLU,OE2,A 184  MET  HE1,,0.432
+A overlap,Clash,A,228,LEU,HD12,A 269  PHE  HB3,,0.432
+A overlap,Clash,A,192,PHE,HB2,A 320  TYR  CE1,,0.43
+A overlap,Clash,A,266,LYS,NZ,A 377  ASP  O,,0.43
+A overlap,Clash,A,238,ARG,HG2,A 243  LEU  CD2,,0.425
+A overlap,Clash,A,102,GLN,OE1,A 108  SER  HB3,,0.418
+A overlap,Clash,A,212,LYS,NZ,A 308  GLY  O,,0.416
+A overlap,Clash,A,66,HIS,HE1,A 177  ILE HG13,,0.415
+A overlap,Clash,A,325,TYR,CD1,A 371  LEU HD21,,0.415
+A overlap,Clash,A,141,CYS,SG,F   1  HEC HMC1,,0.415
+A overlap,Clash,A,338,ILE,HA,A 346  TRP  HZ2,,0.413
+,CaBLAM,A,68,GLN,,,CaBLAM Disfavored,0.043
+,CaBLAM,A,109,ILE,,,CaBLAM Disfavored,0.047
+,CaBLAM,A,135,SER,,,CaBLAM Disfavored,0.031
+,CaBLAM,A,201,ASP,,,CaBLAM Disfavored,0.039
+,CaBLAM,A,224,SER,,,CaBLAM Disfavored,0.01
+,CaBLAM,A,256,ARG,,,CaBLAM Outlier,0.006
+,CaBLAM,A,274,ARG,,,CaBLAM Disfavored,0.043
+,CaBLAM,A,307,LYS,,,CaBLAM Disfavored,0.025
+,CaBLAM,A,308,GLY,,,CA Geom Outlier,0.004
+,CaBLAM,A,309,ASP,,,CaBLAM Outlier,0.006
+,CaBLAM,A,332,CYS,,,CaBLAM Disfavored,0.023
+,CaBLAM,A,358,SER,,,CaBLAM Disfavored,0.037
+,CaBLAM,A,378,THR,,,CaBLAM Disfavored,0.029
+,CaBLAM,A,385,ASP,,,CaBLAM Outlier,0.007
