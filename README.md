@@ -41,14 +41,7 @@ Scope:	Multispecies
 - gromacs:https://drive.google.com/drive/folders/19RwJkxlMdGVywnhBf_3Q5bxG_WHXLU7B?usp=drive_link
  
 ## Results
-All generated figures and tables are included in this repository.
-
-## Comparisons Summary
-
-Differential expression analysis was performed independently
-for each comparison. Key DEGs were selected based on adjusted
-p-value (padj) and log2 fold change thresholds.
+All generated figures and tables are included in the report document.
 
 
-## Report
 
