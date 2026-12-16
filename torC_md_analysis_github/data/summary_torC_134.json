@@ -1,0 +1,104 @@
+{
+  "label": "torC_134_heme_free_clean66",
+  "n_frames_raw": 67,
+  "n_frames_clean": 66,
+  "removed_duplicate_frame": {
+    "raw_index": 18,
+    "step": 100000,
+    "time_ps": 200.0
+  },
+  "length_ns": 6.5,
+  "dt_ps": 100.0,
+  "equilibration_skip_ns": 2.0,
+  "torc_c_rmsd_all_A": [
+    1.228,
+    0.217
+  ],
+  "torc_c_rmsd_post2ns_A": [
+    1.296,
+    0.11
+  ],
+  "whole_rmsd_post2ns_A": [
+    6.077,
+    1.424
+  ],
+  "torc_n_rmsd_post2ns_A": [
+    6.51,
+    1.12
+  ],
+  "lig_rmsd_fitC_all_A": [
+    1.988,
+    0.486
+  ],
+  "lig_rmsd_fitC_post2ns_A": [
+    2.051,
+    0.42
+  ],
+  "rg_post2ns_A": [
+    31.076,
+    0.551
+  ],
+  "sasa_post2ns_nm2": [
+    240.02,
+    3.91
+  ],
+  "frac_frames_ge10_atoms_in_P2": 1.0,
+  "lig_p2_com_dist_all_A": [
+    4.539,
+    0.794,
+    6.353
+  ],
+  "hbonds_33_mean_post2ns": 0.283,
+  "top_contacts_all66": [
+    {
+      "residue": "Thr248",
+      "occupancy": 1.0,
+      "in_P2": true
+    },
+    {
+      "residue": "Gln262",
+      "occupancy": 1.0,
+      "in_P2": true
+    },
+    {
+      "residue": "Ala382",
+      "occupancy": 0.9848484848484848,
+      "in_P2": true
+    },
+    {
+      "residue": "Gly384",
+      "occupancy": 0.9848484848484848,
+      "in_P2": true
+    },
+    {
+      "residue": "Hsd383",
+      "occupancy": 0.9848484848484848,
+      "in_P2": true
+    },
+    {
+      "residue": "Asp385",
+      "occupancy": 0.9696969696969696,
+      "in_P2": true
+    },
+    {
+      "residue": "Phe263",
+      "occupancy": 0.9393939393939394,
+      "in_P2": true
+    },
+    {
+      "residue": "Trp250",
+      "occupancy": 0.9242424242424242,
+      "in_P2": true
+    },
+    {
+      "residue": "Gly249",
+      "occupancy": 0.6363636363636364,
+      "in_P2": true
+    },
+    {
+      "residue": "Glu232",
+      "occupancy": 0.5151515151515151,
+      "in_P2": true
+    }
+  ]
+}
